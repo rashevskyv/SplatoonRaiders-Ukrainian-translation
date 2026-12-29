@@ -1,10 +1,22 @@
 # Splatoon Raiders — українізація
 
-Переклад для Switch 2 (NX2 Flow). Мова гри: English.
+Неофіційний український переклад для Nintendo Switch 2. Стан: бета.
 
-## Встановлення та оновлення
+Перекладено весь текст: діалоги, меню, довідник, підказки. Шрифт має літери Ґ, Є, І, Ї.
+Графіку не перемальовано. Деякі довгі назви в меню можуть вилазити за край.
 
-1. Скопіюйте `rashevskyv-SplatoonRaiders-Ukrainian-translation.json` у `/config/kefir/folder_sync.d/` на картці.
-2. Відкрийте Kefir Hub. Він завантажить переклад і надалі пропонуватиме оновлення.
+Переклад стоїть на місці англійської. Мова гри має бути **English**.
 
-Вручну: скопіюйте вміст теки `files` у `/nx2-flow/0400380020056000/mods/`.
+## Встановлення
+
+1. Завантажте архів `SplatoonRaiders_UA_vN.zip` зі сторінки [Releases](../../releases/latest).
+2. Розпакуйте його в корінь картки пам'яті. Теки архіву стануть на свої місця.
+3. Запустіть гру через NX2 Flow або N-Launcher. Переконайтеся, що мова гри English.
+
+Для nx2-relink скопіюйте вміст теки `mods` з архіву в `sdmc:/nx2-relink/splatoonraiders/mods/`.
+
+## Оновлення через Kefir Hub
+
+Архів уже містить файл `config/kefir/folder_sync.d/rashevskyv-SplatoonRaiders-Ukrainian-translation.json`.
+Відкрийте Kefir Hub: **Updater → Apps**. Там з'являться записи «Splatoon Raiders UA». Оновлюйте потрібний.
+Запис для завантажувача, яким ви не користуєтесь, можна видалити.

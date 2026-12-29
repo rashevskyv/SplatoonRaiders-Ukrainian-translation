@@ -1,1 +1,4 @@
-[{"name": "Splatoon Raiders UA", "repo": "rashevskyv/SplatoonRaiders-Ukrainian-translation", "branch": "main", "remote_dir": "files", "local_dir": "/nx2-flow/0400380020056000/mods"}]
+[
+  {"name": "Splatoon Raiders UA (NX2 Flow)", "repo": "rashevskyv/SplatoonRaiders-Ukrainian-translation", "branch": "main", "remote_dir": "files", "local_dir": "/nx2-flow/0400380020056000/mods"},
+  {"name": "Splatoon Raiders UA (N-Launcher)", "repo": "rashevskyv/SplatoonRaiders-Ukrainian-translation", "branch": "main", "remote_dir": "files", "local_dir": "/switch/n-launcher/0400380020056000/mods"}
+]
